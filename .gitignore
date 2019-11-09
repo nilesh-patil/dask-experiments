@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# generated light curves and the feature table built from them
+data/
+
+# dask leaves these around
+dask-worker-space/
+*.lock
