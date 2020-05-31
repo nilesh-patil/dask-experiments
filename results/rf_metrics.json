@@ -1,0 +1,119 @@
+{
+  "n_train": 3903,
+  "n_test": 1301,
+  "labels": [
+    "delta_scuti",
+    "eclipsing_algol",
+    "eclipsing_contact",
+    "rr_lyrae_ab",
+    "rr_lyrae_c"
+  ],
+  "n_fits": 120,
+  "single_fit_sec": 1.96,
+  "serial_search_sec": 148.3,
+  "dask_search_sec": 49.8,
+  "search_speedup": 2.98,
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "n_estimators": 100
+  },
+  "cv_best_score": 0.9557,
+  "test_accuracy": 0.9562,
+  "confusion_matrix": [
+    [
+      13,
+      1,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      61,
+      12,
+      0,
+      0
+    ],
+    [
+      2,
+      15,
+      438,
+      4,
+      6
+    ],
+    [
+      0,
+      2,
+      0,
+      551,
+      5
+    ],
+    [
+      0,
+      0,
+      4,
+      2,
+      181
+    ]
+  ],
+  "classification_report": {
+    "delta_scuti": {
+      "precision": 0.8666666666666667,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.7878787878787877,
+      "support": 18
+    },
+    "eclipsing_algol": {
+      "precision": 0.7721518987341772,
+      "recall": 0.8356164383561644,
+      "f1-score": 0.8026315789473685,
+      "support": 73
+    },
+    "eclipsing_contact": {
+      "precision": 0.9563318777292577,
+      "recall": 0.9419354838709677,
+      "f1-score": 0.9490790899241603,
+      "support": 465
+    },
+    "rr_lyrae_ab": {
+      "precision": 0.9892280071813285,
+      "recall": 0.9874551971326165,
+      "f1-score": 0.9883408071748879,
+      "support": 558
+    },
+    "rr_lyrae_c": {
+      "precision": 0.9427083333333334,
+      "recall": 0.9679144385026738,
+      "f1-score": 0.9551451187335093,
+      "support": 187
+    },
+    "accuracy": 0.9561875480399693,
+    "macro avg": {
+      "precision": 0.9054173567289527,
+      "recall": 0.8910287560169289,
+      "f1-score": 0.8966150765317428,
+      "support": 1301
+    },
+    "weighted avg": {
+      "precision": 0.9569078386565828,
+      "recall": 0.9561875480399693,
+      "f1-score": 0.9563428192670747,
+      "support": 1301
+    }
+  },
+  "feature_importances": {
+    "n_obs": 0.0095,
+    "mean_mag": 0.0105,
+    "std_mag": 0.027,
+    "amplitude": 0.0379,
+    "mad": 0.0602,
+    "skew": 0.1736,
+    "kurtosis": 0.028,
+    "beyond1std": 0.037,
+    "period": 0.4266,
+    "ls_power": 0.0847,
+    "folded_amplitude": 0.0612,
+    "eta": 0.0437
+  }
+}

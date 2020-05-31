@@ -1,0 +1,9 @@
+{
+  "n_stars": 5204,
+  "n_workers": 8,
+  "serial_sec": 293.79,
+  "threads_sec": 82.18,
+  "distributed_sec": 81.41,
+  "speedup_threads": 3.57,
+  "speedup_distributed": 3.61
+}

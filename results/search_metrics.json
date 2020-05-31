@@ -1,0 +1,38 @@
+{
+  "n_train": 3903,
+  "n_test": 1301,
+  "n_features": 16,
+  "max_iter": 81,
+  "rf_baseline_acc": 0.9677,
+  "rf_lightcurve_only_acc": 0.957,
+  "colour_gain": 0.0108,
+  "brute_force": {
+    "n_configs": 143,
+    "partial_fit_calls": 11583,
+    "wall_sec": 8.3,
+    "best_val": 0.9283,
+    "best_params": {
+      "alpha": 0.000105,
+      "l1_ratio": 0.993572
+    },
+    "test_acc": 0.9254
+  },
+  "hyperband": {
+    "n_models": 143,
+    "partial_fit_calls": 1581,
+    "wall_sec": 2.5,
+    "best_val": 0.9411,
+    "best_params": {
+      "alpha": 0.000398,
+      "l1_ratio": 0.95714
+    },
+    "test_acc": 0.9162
+  },
+  "compute_ratio": 7.33,
+  "worker_sweep_sec": {
+    "1": 7.7,
+    "2": 4.2,
+    "4": 3.1,
+    "8": 2.7
+  }
+}

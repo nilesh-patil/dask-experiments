@@ -1,8 +1,8 @@
 """Turn one light curve into a fixed-length feature vector.
 
 This is the per-star work that the whole project is about parallelising.
-The slow part is the Lomb-Scargle periodogram: for every star we scan a
-few thousand trial frequencies, and that scan is what dominates the
+The slow part is the Lomb-Scargle periodogram: for every star we scan close to a
+hundred thousand trial frequencies, and that scan is what dominates the
 runtime once you have tens of thousands of stars.
 
 The features themselves are the usual variability statistics people feed
